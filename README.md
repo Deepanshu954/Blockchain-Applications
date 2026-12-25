@@ -1,101 +1,40 @@
-# Blockchain Applications Research Platform
+# Blockchain Applications
 
-A comprehensive interactive research platform exploring blockchain technology, from technical foundations to enterprise applications and future innovations. This Next.js application leverages scrollytelling, 3D visualizations, and interactive data widgets to present a deep dive into distributed ledger technology.
+An article about blockchain technology that you can try out while you read. It covers consensus, cryptography, platforms, security and scaling, with animated diagrams, small simulations and a list of over 40 references.
 
-## 🌐  [Live Demo](https://blockchain-applications-medc.vercel.app/)
+**[Read it online](https://blockchain-applications-medc.vercel.app/)**
 
-## 🚀 Key Features
+| Start page | Consensus, step by step |
+| :--: | :--: |
+| ![Title page with an overview of sections and references](docs/start.png) | ![Diagram that compares Proof of Work, Proof of Stake and Byzantine Fault Tolerance](docs/consensus.png) |
 
-*   **Interactive Scrollytelling**: Seamless narrative flow covering Introduction, Background, Architecture, Platforms, Applications, Case Studies, Security, Scalability, and Future Directions.
-*   **3D Visualizations**:
-    *   Ethereum Sharding & Beacon Chain Animation
-    *   Metaverse Architecture
-*   **Interactive Widgets**:
-    *   Consensus Mechanism Simulators (PoW, PoS)
-    *   Cryptography Primitives Explorer
-    *   Platform Comparisons (Public vs Private)
-    *   Layer 2 Solution Visualizers
-*   **Data Dashboards**:
-    *   DeFi Protocol Tables & Choice Metrics
-    *   CBDC Adoption Maps
-    *   Supply Chain Simulations
-    *   Real-time style Metric Cards and Grids
+## What you can try
 
-## 🛠️ Tech Stack
+- **Consensus:** compare how Proof of Work, Proof of Stake and BFT networks agree on a block.
+- **Cryptography:** see how hashes, Merkle trees and signatures work.
+- **Scaling:** look at Layer 2 networks and an animation of Ethereum's sharding plans.
+- **Examples:** follow a delivery through a supply chain, a digital identity, energy trading between neighbours and an electronic vote.
+- **DeFi table:** current values from the [DefiLlama API](https://defillama.com/docs/api). All other numbers are fixed and come from the references.
 
-*   **Framework**: [Next.js 15+](https://nextjs.org/) (App Directory)
-*   **UI Library**: [React 19](https://react.dev/)
-*   **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) with `tailwindcss-animate`
-*   **Animations**: [Framer Motion](https://www.framer.com/motion/)
-*   **3D Graphics**: [React Three Fiber](https://docs.pmnd.rs/react-three-fiber/) & [Drei](https://github.com/pmndrs/drei)
-*   **Icons**: [Lucide React](https://lucide.dev/)
-*   **Charts & Maps**: [Recharts](https://recharts.org/), [React Simple Maps](https://www.react-simple-maps.io/)
-*   **Components**: Radix UI primitives via [shadcn/ui](https://ui.shadcn.com/) patterns.
+## Run it
 
-## 🏁 Getting Started
-
-### Prerequisites
-
-*   Node.js 18.17 or later
-*   npm (comes with Node.js) or yarn/pnpm
-
-### Quick Launch
-
-We provide automated launch scripts for your convenience:
-
-**macOS / Linux:**
-```bash
-./launch.sh
-```
-
-**Windows:**
-```cmd
-launch.bat
-```
-
-### Manual Installation
-
-1.  **Clone the repository**
-    ```bash
-    git clone https://github.com/yourusername/blockchain-applications.git
-    cd blockchain-applications
-    ```
-
-2.  **Install dependencies**
-    ```bash
-    npm install
-    # If you encounter peer dependency issues (common with some React 19 betas), try:
-    npm install --legacy-peer-deps
-    ```
-
-3.  **Run the development server**
-    ```bash
-    npm run dev
-    ```
-
-4.  **Open your browser**
-    Navigate to [http://localhost:3000](http://localhost:3000) to view the application.
-
-## 📖 Project Structure
+You need Node.js 20 or newer.
 
 ```bash
-├── app/                  # Next.js App Router pages and layouts
-├── components/           # React components
-│   ├── scrolly/          # Scrollytelling section components
-│   ├── visualizations/   # Complex 3D and Data visualizations
-│   └── ui/               # Reusable UI primitives (buttons, cards, etc.)
-├── public/               # Static assets
-└── ...config files
+git clone https://github.com/Deepanshu954/Blockchain-Applications.git
+cd Blockchain-Applications
+npm ci
+npm run dev
 ```
 
-## 📄 License
+Open <http://localhost:3000>. `npm run build` writes a static site to `out/`, which any web server can host.
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+## Files
 
-## 🤝 Contributing
+| Folder | Content |
+| --- | --- |
+| `app/page.tsx` | The article |
+| `components/scrolly/` | Sections and the interactive parts of the main text |
+| `components/visualizations/` | The larger examples, such as the supply chain and the vote |
 
-Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests.
-
-## 📚 References
-
-This project aggregates research from over 40+ academic and industry sources, formatted in IEEE style within the References section of the application.
+Built with Next.js 16, React 19, TypeScript, Tailwind CSS, Framer Motion and Three.js. [MIT license](LICENSE)
